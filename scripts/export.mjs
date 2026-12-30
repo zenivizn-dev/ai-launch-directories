@@ -22,7 +22,8 @@ function price(r) {
   const text = Number.isFinite(a)
     ? symbol + a.toLocaleString('en-US', { minimumFractionDigits: a % 1 ? 2 : 0, maximumFractionDigits: 2 })
     : v;
-  return r.price.code ? `${text} (with a code on their page)` : text;
+  const full = text + (r.price.per ? ` a ${r.price.per}` : '') + (r.price.offer ? ' (offer price)' : '');
+  return r.price.code ? `${full} (with a code on their page)` : full;
 }
 
 function reviewTime(r) {
@@ -57,7 +58,7 @@ export function build(data) {
       status: r.status,
       sign_in_asked: Boolean(r.account),
       badge_mentioned: Boolean(r.badge),
-      ...evidence('free', r.free || r.freeoff),
+      ...evidence('free', r.free || r.freeoff || r.freeunclear),
       ...evidence('price', r.price || r.nofee),
       ...evidence('review', r.review),
       ...evidence('badge', r.badge),
