@@ -606,7 +606,7 @@
       "category": "AI tools",
       "free": "yes",
       "price": "$4.99",
-      "review_time": "2 weeks (free listing)",
+      "review_time": "up to a month (free listing)",
       "tranco_rank": null,
       "last_verified": "2026-12-27T22:06:16Z",
       "status": "open",
@@ -618,12 +618,12 @@
       "price_quote": "... directory alongside paid projects Get Started Premium Listing $4.99/ launch Lifetime dofollow backlink — no badge required",
       "price_source_url": "https://ailaunch.space/pricing",
       "price_read": "2026-12-28",
-      "review_quote": "~2-week wait: admin review takes about 2 weeks — we are getting a high volume of submissions",
+      "review_quote": "Longer wait: admin review takes up to a month — we are getting a high volume of submissions",
       "review_source_url": "https://ailaunch.space/pricing",
-      "review_read": "2026-12-28",
-      "badge_quote": "Pick how to list it: free with our badge and a ~2 week review, or Premium to go live today with a lifetime dofollow link.",
+      "review_read": "2026-12-30",
+      "badge_quote": "Pick how to list it: free with our badge and a review that takes up to a month, or Premium to go live today with a lifetime dofollow link.",
       "badge_source_url": "https://ailaunch.space/pricing",
-      "badge_read": "2026-12-28"
+      "badge_read": "2026-12-30"
     },
     {
       "id": "ai-made-easy",
@@ -5930,7 +5930,7 @@
       "last_verified": "2026-12-27T22:05:27Z",
       "status": "open",
       "sign_in_asked": true,
-      "badge_mentioned": false,
+      "badge_mentioned": true,
       "free_quote": "",
       "free_source_url": "",
       "free_read": "",
@@ -5940,9 +5940,9 @@
       "review_quote": "",
       "review_source_url": "",
       "review_read": "",
-      "badge_quote": "",
-      "badge_source_url": "",
-      "badge_read": ""
+      "badge_quote": "Launches with a real description earn a dofollow backlink with 3 upvotes from other people, or our badge on their site.",
+      "badge_source_url": "https://launchef.com/submit",
+      "badge_read": "2026-12-30"
     },
     {
       "id": "launchigniter",
