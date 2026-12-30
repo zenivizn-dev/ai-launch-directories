@@ -183,11 +183,11 @@
   "id": "saashammer",
   "field": "price",
   "old": "$6.99",
-  "new": "$6.99 (offer price)",
+  "new": "$6.99",
   "source_url": "https://saashammer.net/pricing",
   "quote": "One-time launch price $0 $6.99 $9.99",
   "read": "2026-12-30",
-  "note": "The page labels this as a temporary or discounted price"
+  "note": "Regular tier price in a Free / Premium / Spotlight table, not an offer"
  },
  {
   "id": "startuplibrary",
@@ -928,5 +928,61 @@
   "quote": "Free listing requires a reciprocal dofollow backlink.",
   "read": "2026-12-30",
   "note": "Link-back condition, counted the same way as other rows"
+ },
+
+ {
+  "id": "startup-list",
+  "field": "free",
+  "old": "yes",
+  "new": "not_stated",
+  "source_url": "https://startup-list.org/submit",
+  "quote": "Start with seven days free, then £1 per month per startup.",
+  "read": "2026-12-30",
+  "note": "Seven free days, then a monthly fee; the page also still says free to list"
+ },
+
+ {
+  "id": "startup-list",
+  "field": "price",
+  "old": "£10",
+  "new": "£1 a month",
+  "source_url": "https://startup-list.org/submit",
+  "quote": "Start with seven days free, then £1 per month per startup.",
+  "read": "2026-12-30",
+  "note": "£10 is the 3-day Submission Boost, not the listing fee"
+ },
+
+ {
+  "id": "openhunts",
+  "field": "badge_mentioned",
+  "old": false,
+  "new": true,
+  "source_url": "https://openhunts.com/pricing",
+  "quote": "Or add our badge to skip the queue",
+  "read": "2026-12-30",
+  "note": "Optional badge to skip the queue"
+ },
+
+ {
+  "id": "launchpadly",
+  "field": "review_time",
+  "old": "",
+  "new": "1–3 days (free listing)",
+  "source_url": "https://launchpadly.co/pricing",
+  "quote": "Listed after review (1–3 days)",
+  "read": "2026-12-30",
+  "note": "Stated in the Free tier"
+ },
+
+ {
+  "id": "ai-agent-hub",
+  "field": "review_time",
+  "old": "72 hours",
+  "new": "72 hours (free listing)",
+  "source_url": "https://aiagentehub.com/pricing",
+  "quote": "Reviewed and listed within 72 hours",
+  "read": "2026-12-30",
+  "note": "Stated in the $0 tier"
  }
+
 ]
