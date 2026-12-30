@@ -81,3 +81,8 @@ test('a badge correction writes the badge evidence columns', () => {
   assert.deepEqual([a.badge_mentioned, a.badge_quote, a.badge_source_url, a.badge_read], [true, 'q', 'https://a.test/p', '2026-12-30']);
   assert.equal('badge_mentioned_quote' in a, false);
 });
+test('a correction the live data already has is skipped', () => {
+  const [a, b] = apply(build(data).rows, [fix('a', 'free', 'no', 'yes'), fix('b', 'price', '$9.99', '$9.99')]);
+  assert.deepEqual([a.free, a.free_quote], ['yes', 'mail [email address]']);
+  assert.deepEqual([b.price, b.price_quote], ['$9.99', 'q']); // old === new still replaces the evidence
+});
