@@ -1,6 +1,6 @@
 # AI launch directories
 
-435 places where you can submit an AI tool, SaaS or startup for a listing. 312 of them say on their own site that a free listing exists, sometimes with a condition such as a badge or a link back.
+435 places where you can submit an AI tool, SaaS or startup for a listing. 311 of them say on their own site that a free listing exists, sometimes with a condition such as a badge or a link back.
 
 Submit pages were opened on 27 December 2026. Some values were read or corrected later, the latest on 30 December 2026 (see [How it was checked](#how-it-was-checked)).
 
@@ -24,12 +24,12 @@ The CSV is UTF-8 without a byte order mark. In Excel, do not double-click it. Us
 | | Rows |
 |---|---|
 | Listed | 435 |
-| Free listing: `yes` | 312 |
+| Free listing: `yes` | 311 |
 | Free listing: `no` | 21 |
-| Free listing: `not_stated` | 102 |
+| Free listing: `not_stated` | 103 |
 | Price shown | 305 |
 | Page says there are no fees | 8 |
-| Review time shown (73 of these apply to the paid option only) | 208 |
+| Review time shown (73 of these apply to the paid option only) | 209 |
 | With a Tranco rank | 57 |
 
 By category: AI tools 209, Launch sites 103, Software 99, Startups 24.
@@ -70,7 +70,7 @@ By category: AI tools 209, Launch sites 103, Software 99, Startups 24.
 - `(paid option only)`: the site states it for a paid plan. The free queue may be slower.
 - No tag: we do not know which plan it applies to, or the site makes no difference.
 
-The JSON adds `sign_in_asked`, `badge_mentioned`, and `_quote`, `_source_url` and `_read` fields for free, price, review and badge. `badge_mentioned` is `true` where the text we read mentions a badge or asks for a link back to the directory; the badge may be optional. `false` or an empty string means nothing was found, not that the answer is no.
+The JSON adds `sign_in_asked`, `badge_mentioned`, and `_quote`, `_source_url` and `_read` fields for free, price, review and badge. `badge_mentioned` is `true` where we recorded a badge or link-back condition or option; some may be missed. For the other fields, an empty string means nothing was found, not that the answer is no.
 
 ## Example: list the free ones
 
@@ -99,7 +99,7 @@ We are not affiliated with the sites listed.
 - `thatsmy.ai` answered HTTP 502 on 30 December. Its values, including the $0 plan, are the ones read on 27 December.
 - `aipure.ai` has a "limited time free" line in its page data that the page did not visibly show. It stays `not_stated`.
 - `aicorner.net` also shows a $1 plan that it calls a temporary testing plan. We give $29.
-- `shipybara.com` offers seven free days, after which the listing goes offline unless you pay. It stays `not_stated`.
+- `shipybara.com` offers seven free days, after which the listing goes offline unless you pay. `startup-list.org` offers seven free days, then charges £1 a month. Both stay `not_stated`.
 - `heresmyai.com` was not taking new submissions on 30 December. Its `status` still reads `open`.
 - `thepopularapps.com` is listed with an `http://` submit URL (the `https://` address also answered on 30 December 2026).
 - Link status was re-tested on a sample of 30 of the 435 rows on 30 December 2026. All 30 answered with HTTP 200 (one only to a GET request, not HEAD). The other links were not re-tested as a set.
@@ -113,7 +113,7 @@ node scripts/export.mjs           # reads the data behind the live table, then a
 node --test scripts/export.test.mjs
 ```
 
-If the live table has been updated since the dates above, the rebuilt counts can differ from the ones in this README. The script stops if a correction no longer matches the live value, or if there are no rows.
+If the live table has been updated since the dates above, the rebuilt counts can differ from the ones in this README. A correction the live table already has is skipped. The script stops if a live value matches neither the old nor the new value of a correction, or if there are no rows.
 
 ## Contributing
 
