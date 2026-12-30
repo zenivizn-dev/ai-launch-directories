@@ -67,3 +67,12 @@ test('zero rows exits non-zero and writes nothing', () => {
   assert.match(run.stderr, /0 rows/);
   assert.equal(readFileSync(csv, 'utf8'), before);
 });
+test('a corrected price or review time is in its own quote', () => {
+  const corrections = JSON.parse(readFileSync(new URL('../data/corrections.json', import.meta.url), 'utf8'));
+  const numbers = s => (s.replace(/,/g, '').match(/\d+(\.\d+)?/g) || []).map(Number);
+  const missing = corrections
+    .filter(c => c.new !== '' && (c.field === 'price' || c.field === 'review_time'))
+    .filter(c => !numbers(c.new).every(n => numbers(c.quote).includes(n)))
+    .map(c => `${c.id}.${c.field}`);
+  assert.deepEqual(missing, []);
+});
