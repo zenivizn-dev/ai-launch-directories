@@ -1,0 +1,842 @@
+[
+ {
+  "id": "launchef",
+  "field": "price",
+  "old": "$9",
+  "new": "",
+  "source_url": "https://launchef.com/advertise",
+  "quote": "Sidebar card $19 a week",
+  "read": "2026-12-30",
+  "note": "Ad or sponsorship sold by the week, not a listing price"
+ },
+ {
+  "id": "indielaunch-dev",
+  "field": "price",
+  "old": "$2.99",
+  "new": "$4.99 (offer price)",
+  "source_url": "https://indielaunch.dev/pricing",
+  "quote": "2 left at $4.99, then $9.99",
+  "read": "2026-12-30",
+  "note": "$2.99 was an earlier step of a rising price"
+ },
+ {
+  "id": "micro-saas-examples",
+  "field": "price",
+  "old": "$29",
+  "new": "$3",
+  "source_url": "https://www.microsaasexamples.com/submit",
+  "quote": "Basic $3 Standard directory listing",
+  "read": "2026-12-30",
+  "note": "Cheaper Basic tier"
+ },
+ {
+  "id": "ai-tools-time",
+  "field": "price",
+  "old": "$15.99",
+  "new": "$9.99",
+  "source_url": "https://aitoolstime.com/submit",
+  "quote": "$9.99 one-time Listed after human review (~48 hours)",
+  "read": "2026-12-30",
+  "note": "Cheaper Basic tier"
+ },
+ {
+  "id": "betaneon",
+  "field": "price",
+  "old": "$19",
+  "new": "",
+  "source_url": "https://betaneon.com/pricing",
+  "quote": "$19 one time Coming soon",
+  "read": "2026-12-30",
+  "note": "Paid option cannot be bought yet"
+ },
+ {
+  "id": "betaneon",
+  "field": "review_time",
+  "old": "3 days (paid option only)",
+  "new": "",
+  "source_url": "https://betaneon.com/pricing",
+  "quote": "$19 one time Coming soon",
+  "read": "2026-12-30",
+  "note": "The 3-day target belongs to a paid option that cannot be bought yet"
+ },
+ {
+  "id": "fewertools",
+  "field": "price",
+  "old": "£29",
+  "new": "£29",
+  "source_url": "https://fewertools.com/submit/",
+  "quote": "Get a decision in three working days. £29 GBP once.",
+  "read": "2026-12-30",
+  "note": "Kept: the earlier quote was about a 7-day sponsor card; the paid faster review is also £29 and submitting is free"
+ },
+ {
+  "id": "launchvoid",
+  "field": "price",
+  "old": "$9",
+  "new": "",
+  "source_url": "https://www.launchvoid.com/pricing",
+  "quote": "paid Toolkit plans unlock self-serve software tools only",
+  "read": "2026-12-30",
+  "note": "Toolkit plans are a tool bundle, not a listing price"
+ },
+ {
+  "id": "neeed-directory",
+  "field": "price",
+  "old": "$14.50",
+  "new": "$29",
+  "source_url": "https://neeed.directory/submit",
+  "quote": "$14.50 with CHRISTMAS50 until December 31",
+  "read": "2026-12-30",
+  "note": "Regular price: the code ends 31 December 2026"
+ },
+ {
+  "id": "noon-launch",
+  "field": "price",
+  "old": "$13.30",
+  "new": "$19",
+  "source_url": "https://noonlaunch.com/pricing",
+  "quote": "Launch free, or skip the queue for $19",
+  "read": "2026-12-30",
+  "note": "Regular price: the code ends 31 December 2026"
+ },
+ {
+  "id": "megalaunch",
+  "field": "price",
+  "old": "$7.49",
+  "new": "$14.99",
+  "source_url": "https://megalaun.ch/pricing",
+  "quote": "Premium launch Regular price $14.99 Christmas price $7.49",
+  "read": "2026-12-30",
+  "note": "Regular price: the sale ends 31 December 2026"
+ },
+ {
+  "id": "aitoolsdirectory-vip",
+  "field": "price",
+  "old": "$4.95",
+  "new": "$4.95 (offer price)",
+  "source_url": "https://aitoolsdirectory.vip/submit",
+  "quote": "Featured ($4.95 one-time, was $9.9)",
+  "read": "2026-12-30",
+  "note": "The page labels this as a temporary or discounted price"
+ },
+ {
+  "id": "aitrustlist",
+  "field": "price",
+  "old": "$29.70",
+  "new": "$29.70 (offer price)",
+  "source_url": "https://aitrustlist.com/submit",
+  "quote": "70% OFF Launch Fast-Track",
+  "read": "2026-12-30",
+  "note": "The page labels this as a temporary or discounted price"
+ },
+ {
+  "id": "fastlaunch",
+  "field": "price",
+  "old": "$9.90",
+  "new": "$9.90 (offer price)",
+  "source_url": "https://fastlaunch.io/pricing",
+  "quote": "65% OFF Premium Launch $ 9.9",
+  "read": "2026-12-30",
+  "note": "The page labels this as a temporary or discounted price"
+ },
+ {
+  "id": "gptdemo-net",
+  "field": "price",
+  "old": "$19.90",
+  "new": "$19.90 (offer price)",
+  "source_url": "https://www.gptdemo.net/gpt/add-tool",
+  "quote": "Limited Time Premium AI Tool Submission $19.9",
+  "read": "2026-12-30",
+  "note": "The page labels this as a temporary or discounted price"
+ },
+ {
+  "id": "rightaichoice",
+  "field": "price",
+  "old": "$39",
+  "new": "$39 (offer price)",
+  "source_url": "https://rightaichoice.com/submit",
+  "quote": "$39, one-time (launch price until 14 January 2027, then $59)",
+  "read": "2026-12-30",
+  "note": "The page labels this as a temporary or discounted price"
+ },
+ {
+  "id": "saas-curate",
+  "field": "price",
+  "old": "$39",
+  "new": "$39 (offer price)",
+  "source_url": "https://www.saascurate.com/promote",
+  "quote": "$39 50% OFF for new members",
+  "read": "2026-12-30",
+  "note": "The page labels this as a temporary or discounted price"
+ },
+ {
+  "id": "saasearch",
+  "field": "price",
+  "old": "$8.90",
+  "new": "$8.90 (offer price)",
+  "source_url": "https://saasearch.io/submit",
+  "quote": "55% off Founder claim offer",
+  "read": "2026-12-30",
+  "note": "The page labels this as a temporary or discounted price"
+ },
+ {
+  "id": "saashammer",
+  "field": "price",
+  "old": "$6.99",
+  "new": "$6.99 (offer price)",
+  "source_url": "https://saashammer.net/pricing",
+  "quote": "One-time launch price",
+  "read": "2026-12-30",
+  "note": "The page labels this as a temporary or discounted price"
+ },
+ {
+  "id": "startuplibrary",
+  "field": "price",
+  "old": "$5.99",
+  "new": "$5.99 (offer price)",
+  "source_url": "https://startuplibrary.net/submit",
+  "quote": "$5.99 (early bird, normally 9.99)",
+  "read": "2026-12-30",
+  "note": "The page labels this as a temporary or discounted price"
+ },
+ {
+  "id": "startuporbit",
+  "field": "price",
+  "old": "$10",
+  "new": "$10 (offer price)",
+  "source_url": "https://startuporbit.app/pricing",
+  "quote": "New Year offer $5 off",
+  "read": "2026-12-30",
+  "note": "The page labels this as a temporary or discounted price"
+ },
+ {
+  "id": "artificial-intelligence-tools-list",
+  "field": "price",
+  "old": "$6",
+  "new": "$6 (offer price)",
+  "source_url": "https://www.artificialintelligencetoolslist.com/list-your-tool",
+  "quote": "$6 one time (launch price)",
+  "read": "2026-12-30",
+  "note": "The page labels this as a temporary or discounted price"
+ },
+ {
+  "id": "scriptbyai",
+  "field": "price",
+  "old": "$39",
+  "new": "$39 (offer price)",
+  "source_url": "https://www.scriptbyai.com/submit-resources/",
+  "quote": "Our limited-time introductory price is $39",
+  "read": "2026-12-30",
+  "note": "The page labels this as a temporary or discounted price"
+ },
+ {
+  "id": "launch-list",
+  "field": "price",
+  "old": "$9",
+  "new": "$9 (offer price)",
+  "source_url": "https://www.launch-list.org/pricing",
+  "quote": "Get Featured was $19 $9",
+  "read": "2026-12-30",
+  "note": "The page labels this as a temporary or discounted price"
+ },
+ {
+  "id": "delv",
+  "field": "price",
+  "old": "",
+  "new": "$19",
+  "source_url": "https://delv.tools/submit",
+  "quote": "A $19 fast lane gets your tool reviewed within 48 hours",
+  "read": "2026-12-30",
+  "note": "Price was on the page"
+ },
+ {
+  "id": "tooloteca",
+  "field": "price",
+  "old": "",
+  "new": "$14.99",
+  "source_url": "https://tooloteca.com/submit",
+  "quote": "launch instantly for $14.99",
+  "read": "2026-12-30",
+  "note": "Price was on the page"
+ },
+ {
+  "id": "tiny-startups",
+  "field": "price",
+  "old": "",
+  "new": "£99",
+  "source_url": "https://tally.so/r/wMzP8X",
+  "quote": "optional upgrades starting from £99",
+  "read": "2026-12-30",
+  "note": "Price was on the page"
+ },
+ {
+  "id": "saas-page",
+  "field": "price",
+  "old": "",
+  "new": "$9",
+  "source_url": "https://www.saaspa.ge/submit",
+  "quote": "Boost for $9 to go live this week",
+  "read": "2026-12-30",
+  "note": "Price was on the page"
+ },
+ {
+  "id": "letslaunch",
+  "field": "review_time",
+  "old": "7 days",
+  "new": "",
+  "source_url": "https://letslaunch.today/submit-your-startup",
+  "quote": "a published listing has 7 days from launch to collect 5 qualifying upvotes",
+  "read": "2026-12-30",
+  "note": "7 days is an upvote deadline, not a review time"
+ },
+ {
+  "id": "justlaunched",
+  "field": "review_time",
+  "old": "3 business days (free listing)",
+  "new": "3 business days",
+  "source_url": "https://justlaunched.fyi/submit",
+  "quote": "There is no free plan",
+  "read": "2026-12-30",
+  "note": "No free listing exists, so the (free listing) tag was wrong"
+ },
+ {
+  "id": "aigregator",
+  "field": "review_time",
+  "old": "3-5 business days (free listing)",
+  "new": "3-5 business days",
+  "source_url": "https://aigregator.com/pricing",
+  "quote": "Review in 3-5 business days",
+  "read": "2026-12-30",
+  "note": "The time is stated for paid plans; no free listing on the pricing list"
+ },
+ {
+  "id": "ai-tool-index",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://aitoolindex.io/submit",
+  "quote": "Basic listings are free.",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "ai-tool-seekers",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://aitoolseekers.com/pricing",
+  "quote": "Listing your AI tool here is free",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "aibesttop-tools",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://aibesttop.com/submit",
+  "quote": "Once we verify the badge, you can submit for free",
+  "read": "2026-12-30",
+  "note": "Free with a badge"
+ },
+ {
+  "id": "aimarketly",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://www.aimarketly.com/submit",
+  "quote": "get a free, permanent dofollow listing",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "aitoolpier",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://aitoolpier.com/submit",
+  "quote": "Free Nofollow No badge required",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "best-of-ai",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://bestofai.io/submit/",
+  "quote": "There's no fee to submit a tool or to stay listed.",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "bestaiagents-org",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://bestaiagents.org/submit/",
+  "quote": "Free: goes live in about 6 months (free queue).",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "brick-launch",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://bricklaun.ch/submit",
+  "quote": "Add the badge for free, or pay $9 to skip it.",
+  "read": "2026-12-30",
+  "note": "Free with a badge"
+ },
+ {
+  "id": "directory-llmstxt-cloud",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://directory.llmstxt.cloud/submit",
+  "quote": "Standard Free Standard review (1-3 months)",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "dokey-ai",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://dokeyai.com/submit",
+  "quote": "Add our partner's link to your footer. Your website will be approved for free!",
+  "read": "2026-12-30",
+  "note": "Free with a partner link"
+ },
+ {
+  "id": "hawk-startup",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://hawkstartup.com/submit/",
+  "quote": "Listing on Hawk Startup (DR 53) is free.",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "heresmyai-com",
+  "field": "free",
+  "old": "not_stated",
+  "new": "no",
+  "source_url": "https://heresmyai.com/tools/submit",
+  "quote": "Submissions are currently closed. We’re not taking new tools right now.",
+  "read": "2026-12-30",
+  "note": "The page is not taking new submissions"
+ },
+ {
+  "id": "heresmyai-com",
+  "field": "price",
+  "old": "No fees",
+  "new": "",
+  "source_url": "https://heresmyai.com/tools/submit",
+  "quote": "Submissions are currently closed. We’re not taking new tools right now.",
+  "read": "2026-12-30",
+  "note": "The page is not taking new submissions"
+ },
+ {
+  "id": "heresmyai-com",
+  "field": "review_time",
+  "old": "1-2 days",
+  "new": "",
+  "source_url": "https://heresmyai.com/tools/submit",
+  "quote": "Submissions are currently closed. We’re not taking new tools right now.",
+  "read": "2026-12-30",
+  "note": "The page is not taking new submissions"
+ },
+ {
+  "id": "indexof-ai",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://indexof.ai/pricing",
+  "quote": "Free + Badge $0",
+  "read": "2026-12-30",
+  "note": "Free with a badge"
+ },
+ {
+  "id": "neeed-directory",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://neeed.directory/pricing",
+  "quote": "A Free listing costs nothing.",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "show-me-best-ai",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://showmebest.ai/submit",
+  "quote": "FREE Listing $0 Basic listing for starters",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "startupstools-com",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://startupstools.com/submit/",
+  "quote": "Free Goes live in about 6 months (free queue).",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "swipetolaunch",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://swipetolaunch.com/submit",
+  "quote": "Publish free with our homepage badge",
+  "read": "2026-12-30",
+  "note": "Free with a badge"
+ },
+ {
+  "id": "t0ai",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://t0ai.com/submit",
+  "quote": "Free Submit after adding the required T0AI backlink.",
+  "read": "2026-12-30",
+  "note": "Free with a backlink"
+ },
+ {
+  "id": "toolcurio",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://toolcurio.com/submit",
+  "quote": "Standard (Free) Lifetime listing",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "aitoolsdirectory-vip",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://aitoolsdirectory.vip/pricing",
+  "quote": "Basic Free curated listing with a JS redirect link",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "ai-tool-center",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://aitoolcenter.com/pricing",
+  "quote": "Free Plan $0 Review in 5-7 days",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "noon-launch",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://noonlaunch.com/pricing",
+  "quote": "Standard $0 free forever",
+  "read": "2026-12-30",
+  "note": "Page offers a free listing"
+ },
+ {
+  "id": "hunt-startup",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://huntstartup.com/get-featured/",
+  "quote": "$0 Free Badge embed required for dofollow",
+  "read": "2026-12-30",
+  "note": "Free listing"
+ },
+ {
+  "id": "launch-list",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://www.launch-list.org/pricing",
+  "quote": "Launch for free: upvote 3 other products",
+  "read": "2026-12-30",
+  "note": "Free after upvoting"
+ },
+ {
+  "id": "the-launch-story",
+  "field": "free",
+  "old": "yes",
+  "new": "yes",
+  "source_url": "https://thelaunchstory.com/",
+  "quote": "Launch free 4 of 10 free spots open",
+  "read": "2026-12-30",
+  "note": "Earlier quote was about a readiness check, not a listing"
+ },
+ {
+  "id": "saas-page",
+  "field": "free",
+  "old": "yes",
+  "new": "yes",
+  "source_url": "https://www.saaspa.ge/submit",
+  "quote": "Launch free and climb on upvotes",
+  "read": "2026-12-30",
+  "note": "Better quote"
+ },
+ {
+  "id": "launchvoid",
+  "field": "free",
+  "old": "yes",
+  "new": "yes",
+  "source_url": "https://www.launchvoid.com/pricing",
+  "quote": "Starter Free Forever $0",
+  "read": "2026-12-30",
+  "note": "Better quote"
+ },
+ {
+  "id": "submitmysaas-com",
+  "field": "free",
+  "old": "yes",
+  "new": "yes",
+  "source_url": "https://submitmysaas.com/pricing",
+  "quote": "Launch for Free",
+  "read": "2026-12-30",
+  "note": "Better quote; badge required for the free slot"
+ },
+ {
+  "id": "justlaunched",
+  "field": "free",
+  "old": "not_stated",
+  "new": "no",
+  "source_url": "https://justlaunched.fyi/submit",
+  "quote": "There is no free plan",
+  "read": "2026-12-30",
+  "note": "Page says there is no free listing"
+ },
+ {
+  "id": "drop-your-ai",
+  "field": "free",
+  "old": "not_stated",
+  "new": "no",
+  "source_url": "https://www.dropyourai.com/submit-tool",
+  "quote": "Can I submit my AI tool for free? No.",
+  "read": "2026-12-30",
+  "note": "Page says there is no free listing"
+ },
+ {
+  "id": "dessign",
+  "field": "free",
+  "old": "not_stated",
+  "new": "no",
+  "source_url": "https://dessign.net/submit-tool/",
+  "quote": "We currently accept paid product submissions only.",
+  "read": "2026-12-30",
+  "note": "Page says there is no free listing"
+ },
+ {
+  "id": "simplify-ai-tools",
+  "field": "free",
+  "old": "not_stated",
+  "new": "no",
+  "source_url": "https://simplifyaitools.com/submit-tool/",
+  "quote": "Can I submit my AI tool for free? Not at the moment.",
+  "read": "2026-12-30",
+  "note": "Page says there is no free listing"
+ },
+ {
+  "id": "perchance-ai",
+  "field": "free",
+  "old": "not_stated",
+  "new": "no",
+  "source_url": "https://perchance-ai.net/submit",
+  "quote": "Paid listing only",
+  "read": "2026-12-30",
+  "note": "Page says there is no free listing"
+ },
+ {
+  "id": "directory-top",
+  "field": "free",
+  "old": "not_stated",
+  "new": "no",
+  "source_url": "https://directory.top/submit",
+  "quote": "We offer a single, paid submission option",
+  "read": "2026-12-30",
+  "note": "Page says there is no free listing"
+ },
+ {
+  "id": "aback-launch",
+  "field": "price",
+  "old": "",
+  "new": "$5",
+  "source_url": "https://abacklaunch.com/pricing",
+  "quote": "$5 One-time",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "agentsindex",
+  "field": "price",
+  "old": "",
+  "new": "$49 a year",
+  "source_url": "https://agentsindex.ai/submit",
+  "quote": "Verified $49 a year",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "ai-agent-hub",
+  "field": "price",
+  "old": "",
+  "new": "$9.90",
+  "source_url": "https://aiagentehub.com/pricing",
+  "quote": "$ 9.9 No backlink required",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "ai-tool-center",
+  "field": "price",
+  "old": "",
+  "new": "$9.90",
+  "source_url": "https://aitoolcenter.com/pricing",
+  "quote": "Starter Plan $9.9",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "aibesttop-tools",
+  "field": "price",
+  "old": "",
+  "new": "$9.90",
+  "source_url": "https://aibesttop.com/pricing",
+  "quote": "Pro $9.90 Featured placement",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "aitoolpier",
+  "field": "price",
+  "old": "",
+  "new": "$19",
+  "source_url": "https://aitoolpier.com/submit",
+  "quote": "Premium $19 Dofollow",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "aitools",
+  "field": "price",
+  "old": "",
+  "new": "$9",
+  "source_url": "https://allaitools.app/submit",
+  "quote": "Homepage spot — $9 Permanent in-site listing",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "ainave",
+  "field": "price",
+  "old": "",
+  "new": "$5",
+  "source_url": "https://ainave.com/pricing",
+  "quote": "Verified $5 once per product",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "aiso-tools",
+  "field": "price",
+  "old": "$99",
+  "new": "$25",
+  "source_url": "https://aisotools.com/submit",
+  "quote": "Some listings need our badge or a one-time $25",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "altern",
+  "field": "price",
+  "old": "",
+  "new": "$19.99",
+  "source_url": "https://altern.ai/submit",
+  "quote": "$19.99 Growth Popular Everything in Base",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "app-launcher",
+  "field": "price",
+  "old": "$14",
+  "new": "$5",
+  "source_url": "https://www.applauncher.io/pricing",
+  "quote": "Do-Follow Backlink $5 one-time payment",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "app-rater",
+  "field": "price",
+  "old": "",
+  "new": "$14 a month",
+  "source_url": "https://apprater.net/add",
+  "quote": "Monthly $14 USD per month",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "dokey-ai",
+  "field": "price",
+  "old": "",
+  "new": "$9.90",
+  "source_url": "https://dokeyai.com/pricing",
+  "quote": "$ 9.9 USD Review in 24 hours",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "indexof-ai",
+  "field": "price",
+  "old": "",
+  "new": "$9.99",
+  "source_url": "https://indexof.ai/pricing",
+  "quote": "Pro $9.99 No badge",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "show-me-best-ai",
+  "field": "price",
+  "old": "",
+  "new": "$9.99",
+  "source_url": "https://showmebest.ai/submit",
+  "quote": "BASIC Listing $ 9.99",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "fresh-tools-list",
+  "field": "price",
+  "old": "$9.99",
+  "new": "$4.99",
+  "source_url": "https://freshtoolslist.com/submit/",
+  "quote": "one payment of $4.99 , no subscription",
+  "read": "2026-12-30",
+  "note": "Lower or missing price found in the 2026-12-30 sweep"
+ },
+ {
+  "id": "ai-tools-saver",
+  "field": "free",
+  "old": "not_stated",
+  "new": "no",
+  "source_url": "https://www.aitoolsaver.com/get-featured",
+  "quote": "Unfortunately, we don’t provide free listings",
+  "read": "2026-12-30",
+  "note": "Page says there is no free listing"
+ }
+]
