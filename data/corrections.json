@@ -85,7 +85,7 @@
   "old": "$14.50",
   "new": "$29",
   "source_url": "https://neeed.directory/submit",
-  "quote": "$14.50 with CHRISTMAS50 until December 31",
+  "quote": "$29 one-time $14.50 with CHRISTMAS50 until December 31",
   "read": "2026-12-30",
   "note": "Regular price: the code ends 31 December 2026"
  },
@@ -97,7 +97,7 @@
   "source_url": "https://noonlaunch.com/pricing",
   "quote": "Launch free, or skip the queue for $19",
   "read": "2026-12-30",
-  "note": "Regular price: the code ends 31 December 2026"
+  "note": "Regular price: the code is valid until 3 January 2027, 11:59 PM IST"
  },
  {
   "id": "megalaunch",
@@ -125,7 +125,7 @@
   "old": "$29.70",
   "new": "$29.70 (offer price)",
   "source_url": "https://aitrustlist.com/submit",
-  "quote": "70% OFF Launch Fast-Track",
+  "quote": "70% OFF Launch Fast-Track 24h review & permanent DoFollow link $29.7 $99 / one-time",
   "read": "2026-12-30",
   "note": "The page labels this as a temporary or discounted price"
  },
@@ -175,7 +175,7 @@
   "old": "$8.90",
   "new": "$8.90 (offer price)",
   "source_url": "https://saasearch.io/submit",
-  "quote": "55% off Founder claim offer",
+  "quote": "Premium Launch $8.90 $19.90 55% off Founder claim offer",
   "read": "2026-12-30",
   "note": "The page labels this as a temporary or discounted price"
  },
@@ -185,7 +185,7 @@
   "old": "$6.99",
   "new": "$6.99 (offer price)",
   "source_url": "https://saashammer.net/pricing",
-  "quote": "One-time launch price",
+  "quote": "One-time launch price $0 $6.99 $9.99",
   "read": "2026-12-30",
   "note": "The page labels this as a temporary or discounted price"
  },
@@ -205,7 +205,7 @@
   "old": "$10",
   "new": "$10 (offer price)",
   "source_url": "https://startuporbit.app/pricing",
-  "quote": "New Year offer $5 off",
+  "quote": "Paid launch $15 $10 one-time New Year offer $5 off",
   "read": "2026-12-30",
   "note": "The page labels this as a temporary or discounted price"
  },
@@ -295,7 +295,7 @@
   "old": "3 business days (free listing)",
   "new": "3 business days",
   "source_url": "https://justlaunched.fyi/submit",
-  "quote": "There is no free plan",
+  "quote": "Standard submissions are reviewed within 3 business days",
   "read": "2026-12-30",
   "note": "No free listing exists, so the (free listing) tag was wrong"
  },
@@ -838,5 +838,15 @@
   "quote": "Unfortunately, we don’t provide free listings",
   "read": "2026-12-30",
   "note": "Page says there is no free listing"
+ },
+ {
+  "id": "thatsmyai",
+  "field": "free",
+  "old": "not_stated",
+  "new": "yes",
+  "source_url": "https://thatsmy.ai/submit-tool",
+  "quote": "Listing Plan * Free$0Basic listing with SEO backlink",
+  "read": "2026-12-27",
+  "note": "The quote read on 27 December lists a $0 plan; the page answered HTTP 502 on 30 December"
  }
 ]
