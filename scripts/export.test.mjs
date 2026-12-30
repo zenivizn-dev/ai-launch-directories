@@ -1,6 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { build, toCsv } from './export.mjs';
+import { spawnSync } from 'node:child_process';
+import { readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { apply, build, toCsv } from './export.mjs';
 
 const at = '2026-01-02T03:04:05Z';
 const base = { id: 'a', name: 'A, "B"', host: 'a.test', kind: 'Software', submit_url: 'https://a.test/submit', status: 'open', last_opened: at };
@@ -18,7 +23,7 @@ test('keeps only the rows the live table lists', () => {
 test('cell values match what the table says', () => {
   const [a, b, c] = build(data).rows;
   assert.deepEqual([a.free, a.price, a.review_time], ['yes', '', '24 hours (paid option only)']);
-  assert.deepEqual([b.free, b.price], ['paused', '$9.99']);
+  assert.deepEqual([b.free, b.price], ['no', '$9.99']);
   assert.deepEqual([c.free, c.price], ['not_stated', 'No fees']);
   assert.equal(a.free_quote, 'mail [email address]');
 });
@@ -27,4 +32,38 @@ test('CSV follows RFC 4180 quoting', () => {
   assert.equal(lines[0], 'name,website,submit_url,category,free,price,review_time,tranco_rank,last_verified,status');
   assert.ok(lines[1].startsWith('"A, ""B""",a.test,'));
   assert.equal(lines.length, 5);
+});
+
+const fix = (id, field, old, value) => ({ id, field, old, new: value, source_url: 'https://a.test/p', quote: 'q', read: '2026-12-30', note: 'n' });
+
+test('corrections replace the value and its evidence', () => {
+  const [a, b] = apply(build(data).rows, [fix('a', 'free', 'yes', 'no'), fix('b', 'price', '$9.99', '$5')]);
+  assert.deepEqual([a.free, a.free_quote, a.free_source_url, a.free_read], ['no', 'q', 'https://a.test/p', '2026-12-30']);
+  assert.deepEqual([b.price, b.price_quote], ['$5', 'q']);
+});
+test('an emptied value keeps no quote', () => {
+  const [a] = apply(build(data).rows, [fix('a', 'review_time', '24 hours (paid option only)', '')]);
+  assert.deepEqual([a.review_time, a.review_quote, a.review_source_url, a.review_read], ['', '', '', '']);
+});
+test('a correction that no longer fits the data is an error', () => {
+  assert.throws(() => apply(build(data).rows, [fix('zz', 'price', '', '$1')]), /zz/);
+  assert.throws(() => apply(build(data).rows, [fix('b', 'price', '$1', '$2')]), /expected/);
+});
+test('every correction in data/corrections.json is in the published files', () => {
+  const read = f => JSON.parse(readFileSync(new URL('../data/' + f, import.meta.url), 'utf8'));
+  const rows = new Map(read('ai-launch-directories.json').rows.map(r => [r.id, r]));
+  const corrections = read('corrections.json');
+  assert.ok(corrections.length > 0);
+  for (const c of corrections) assert.equal(rows.get(c.id)[c.field], c.new, `${c.id}.${c.field}`);
+  for (const r of rows.values()) if (r.review_time.endsWith('(free listing)')) assert.equal(r.free, 'yes', r.id);
+});
+test('zero rows exits non-zero and writes nothing', () => {
+  const file = join(mkdtempSync(join(tmpdir(), 'export-')), 'data.js');
+  writeFileSync(file, 'window.DIRECTORY = {"rows": []};');
+  const csv = new URL('../data/ai-launch-directories.csv', import.meta.url);
+  const before = readFileSync(csv, 'utf8');
+  const run = spawnSync(process.execPath, [fileURLToPath(new URL('./export.mjs', import.meta.url)), file], { encoding: 'utf8' });
+  assert.notEqual(run.status, 0);
+  assert.match(run.stderr, /0 rows/);
+  assert.equal(readFileSync(csv, 'utf8'), before);
 });
