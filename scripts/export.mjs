@@ -49,7 +49,7 @@ export function build(data) {
       website: r.host,
       submit_url: r.submit_url,
       category: r.kind,
-      free: r.free ? 'yes' : r.freeoff ? 'paused' : 'not_stated',
+      free: r.free ? 'yes' : r.freeoff ? 'no' : 'not_stated',
       price: price(r),
       review_time: reviewTime(r),
       tranco_rank: r.rank ?? null,
@@ -63,6 +63,21 @@ export function build(data) {
       ...evidence('badge', r.badge),
     }));
   return { rank_source: data.rank_source, rows };
+}
+
+// data/corrections.json: values re-read on the site after the live table was built.
+// `old` has to match, so a correction cannot silently overwrite newer data.
+export function apply(rows, corrections) {
+  const byId = new Map(rows.map(r => [r.id, { ...r }]));
+  for (const c of corrections) {
+    const row = byId.get(c.id);
+    if (!row) throw new Error(`correction for unknown id ${c.id}`);
+    if (row[c.field] !== c.old) throw new Error(`${c.id}.${c.field}: expected "${c.old}", found "${row[c.field]}"`);
+    const prefix = c.field === 'review_time' ? 'review' : c.field;
+    const kept = c.new !== '';
+    Object.assign(row, { [c.field]: c.new }, evidence(prefix, kept ? { quote: c.quote, url: c.source_url, read: c.read } : null));
+  }
+  return [...byId.values()];
 }
 
 export function toCsv(rows) {
@@ -83,10 +98,12 @@ async function main(from = LIVE) {
     source = await readFile(from, 'utf8');
   }
   const out = build(parse(source));
+  if (!out.rows.length) throw new Error(`0 rows in ${from}; nothing written`);
+  const dir = new URL('../data/', import.meta.url);
+  out.rows = apply(out.rows, JSON.parse(await readFile(new URL('corrections.json', dir), 'utf8')));
   const free = out.rows.filter(r => r.free === 'yes').length;
   const lastVerified = out.rows.map(r => r.last_verified).sort().at(-1);
   const json = { rank_source: out.rank_source, last_verified: lastVerified, count: out.rows.length, free_count: free, rows: out.rows };
-  const dir = new URL('../data/', import.meta.url);
   await writeFile(new URL('ai-launch-directories.csv', dir), toCsv(out.rows));
   await writeFile(new URL('ai-launch-directories.json', dir), JSON.stringify(json, null, 2) + '\n');
   console.log(`rows ${out.rows.length}, free ${free}, last verified ${lastVerified}`);
