@@ -983,6 +983,39 @@
   "quote": "Reviewed and listed within 72 hours",
   "read": "2026-12-30",
   "note": "Stated in the $0 tier"
+ },
+
+ {
+  "id": "launchef",
+  "field": "badge_mentioned",
+  "old": false,
+  "new": true,
+  "source_url": "https://launchef.com/submit",
+  "quote": "Launches with a real description earn a dofollow backlink with 3 upvotes from other people, or our badge on their site.",
+  "read": "2026-12-30",
+  "note": "Optional badge: with their badge on your site a launch earns their dofollow backlink (the other way is 3 upvotes)"
+ },
+
+ {
+  "id": "ai-launch-space",
+  "field": "review_time",
+  "old": "2 weeks (free listing)",
+  "new": "up to a month (free listing)",
+  "source_url": "https://ailaunch.space/pricing",
+  "quote": "Longer wait: admin review takes up to a month — we are getting a high volume of submissions",
+  "read": "2026-12-30",
+  "note": "Their page changed after 2026-12-27: the free queue now takes up to a month (it said about 2 weeks)"
+ },
+
+ {
+  "id": "ai-launch-space",
+  "field": "badge_mentioned",
+  "old": true,
+  "new": true,
+  "source_url": "https://ailaunch.space/pricing",
+  "quote": "Pick how to list it: free with our badge and a review that takes up to a month, or Premium to go live today with a lifetime dofollow link.",
+  "read": "2026-12-30",
+  "note": "Kept: the free listing needs their badge; quote updated (the old one said a ~2 week review)"
  }
 
 ]
