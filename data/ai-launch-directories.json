@@ -2,7 +2,7 @@
   "rank_source": "Tranco top 1M list, ID 49PKX",
   "last_verified": "2026-12-27T22:07:41Z",
   "count": 435,
-  "free_count": 313,
+  "free_count": 312,
   "rows": [
     {
       "id": "10015-tools",
@@ -260,7 +260,7 @@
       "last_verified": "2026-12-27T22:06:13Z",
       "status": "open",
       "sign_in_asked": false,
-      "badge_mentioned": false,
+      "badge_mentioned": true,
       "free_quote": "Free listings need a dofollow backlink.",
       "free_source_url": "https://aiagentehub.com/pricing",
       "free_read": "2026-12-28",
@@ -270,9 +270,9 @@
       "review_quote": "Reviewed and listed within 72 hours",
       "review_source_url": "https://aiagentehub.com/pricing",
       "review_read": "2026-12-28",
-      "badge_quote": "",
-      "badge_source_url": "",
-      "badge_read": ""
+      "badge_quote": "Free listing requires a reciprocal dofollow backlink.",
+      "badge_source_url": "https://aiagentehub.com/pricing",
+      "badge_read": "2026-12-30"
     },
     {
       "id": "ai-agents-directory",
@@ -5255,7 +5255,7 @@
       "last_verified": "2026-12-27T22:06:44Z",
       "status": "open",
       "sign_in_asked": true,
-      "badge_mentioned": false,
+      "badge_mentioned": true,
       "free_quote": "Free $0",
       "free_source_url": "https://indiehustles.com/login?next=%2Fsubmit",
       "free_read": "2026-12-27",
@@ -5265,9 +5265,9 @@
       "review_quote": "Live in about 4 months",
       "review_source_url": "https://indiehustles.com/login?next=%2Fsubmit",
       "review_read": "2026-12-27",
-      "badge_quote": "",
-      "badge_source_url": "",
-      "badge_read": ""
+      "badge_quote": "Joins the queue once our badge is on your site.",
+      "badge_source_url": "https://indiehustles.com/login?next=%2Fsubmit",
+      "badge_read": "2026-12-30"
     },
     {
       "id": "indielaunch-dev",
@@ -6281,7 +6281,7 @@
       "last_verified": "2026-12-27T22:05:31Z",
       "status": "open",
       "sign_in_asked": true,
-      "badge_mentioned": false,
+      "badge_mentioned": true,
       "free_quote": "Free listings review in 1–3 days with a site badge, or upgrade to Featured ($9) or Premium ($29) during ...",
       "free_source_url": "https://launchpadly.co/login?redirect=%2Fsubmit",
       "free_read": "2026-12-27",
@@ -6291,9 +6291,9 @@
       "review_quote": "",
       "review_source_url": "",
       "review_read": "",
-      "badge_quote": "",
-      "badge_source_url": "",
-      "badge_read": ""
+      "badge_quote": "Free listings review in 1–3 days with a site badge",
+      "badge_source_url": "https://launchpadly.co/login?redirect=%2Fsubmit",
+      "badge_read": "2026-12-30"
     },
     {
       "id": "launchpigeon",
@@ -7273,7 +7273,7 @@
       "website": "open-launch.com",
       "submit_url": "https://open-launch.com/projects/submit",
       "category": "Launch sites",
-      "free": "yes",
+      "free": "no",
       "price": "$12",
       "review_time": "",
       "tranco_rank": 744304,
@@ -7283,7 +7283,7 @@
       "badge_mentioned": true,
       "free_quote": "Free launches are fully booked into 2027.",
       "free_source_url": "https://open-launch.com/pricing",
-      "free_read": "2026-12-28",
+      "free_read": "2026-12-30",
       "price_quote": "... email you when it reopens — just start a launch. Premium Launch $12 /launch The only way to launch right now — and less ...",
       "price_source_url": "https://open-launch.com/pricing",
       "price_read": "2026-12-28",
@@ -7311,9 +7311,9 @@
       "free_quote": "Free Launch",
       "free_source_url": "https://openhunts.com/pricing",
       "free_read": "2026-12-28",
-      "price_quote": "Twitter/Newsletter shoutout if #1 Launch for free Premium Launch $14.9/launch $9.69with codeOHMAS35 Skip the wait. Launch ...",
+      "price_quote": "Premium Launch $14.9 /launch $9.69 with code OHMAS35",
       "price_source_url": "https://openhunts.com/pricing",
-      "price_read": "2026-12-28",
+      "price_read": "2026-12-30",
       "review_quote": "Current queue ~60 weeks",
       "review_source_url": "https://openhunts.com/pricing",
       "review_read": "2026-12-28",
@@ -7388,7 +7388,7 @@
       "last_verified": "2026-12-27T22:06:52Z",
       "status": "open",
       "sign_in_asked": true,
-      "badge_mentioned": false,
+      "badge_mentioned": true,
       "free_quote": "Get the free listing badge and HTML",
       "free_source_url": "https://pickapps.org/submit",
       "free_read": "2026-12-27",
@@ -7398,9 +7398,9 @@
       "review_quote": "",
       "review_source_url": "",
       "review_read": "",
-      "badge_quote": "",
-      "badge_source_url": "",
-      "badge_read": ""
+      "badge_quote": "We verify the PickApps badge before approving free listings.",
+      "badge_source_url": "https://pickapps.org/submit",
+      "badge_read": "2026-12-30"
     },
     {
       "id": "popularaitools-ai",
@@ -8900,7 +8900,7 @@
       "last_verified": "2026-12-27T22:05:57Z",
       "status": "open",
       "sign_in_asked": false,
-      "badge_mentioned": false,
+      "badge_mentioned": true,
       "free_quote": "List your startup free in minutes — then track competitors with Radar.",
       "free_source_url": "https://startup-list.org/submit",
       "free_read": "2026-12-27",
@@ -8910,9 +8910,9 @@
       "review_quote": "Every startup is reviewed by hand, which usually takes 12–15 hours depending on volume.",
       "review_source_url": "https://startup-list.org/submit",
       "review_read": "2026-12-27",
-      "badge_quote": "",
-      "badge_source_url": "",
-      "badge_read": ""
+      "badge_quote": "You can also add our small \"Listed on Startup List\" badge to your website and validate it to publish sooner.",
+      "badge_source_url": "https://startup-list.org/submit",
+      "badge_read": "2026-12-30"
     },
     {
       "id": "startup-stash",
@@ -11307,9 +11307,9 @@
       "free_quote": "Free $0",
       "free_source_url": "https://twelve.tools/submit",
       "free_read": "2026-12-27",
-      "price_quote": "... badge space? Get listed with a paid submission Most popular Pro $36 one-time payment — no subscription $36 $25.20 FROGDR",
+      "price_quote": "Pro $ 36 one-time payment — no subscription $36 $25.20 FROGDR",
       "price_source_url": "https://twelve.tools/submit",
-      "price_read": "2026-12-27",
+      "price_read": "2026-12-30",
       "review_quote": "✓ Reviewed within 72 hours",
       "review_source_url": "https://twelve.tools/submit",
       "review_read": "2026-12-27",
