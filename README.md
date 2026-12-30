@@ -7,7 +7,7 @@ Submit pages were opened on 27 December 2026. Some values were read or corrected
 - Sortable table: https://tools.seeknoter.com/ai-launch-directories/
 - Spreadsheet pack (free download, pay what you want): https://seeknoter.gumroad.com/l/ooewjg
 
-The table and the spreadsheet pack do not include the corrections of 30 December 2026 yet. Where they differ from the files here, use the files here.
+The table and the spreadsheet pack include the same corrections of 30 December 2026 as the files here.
 
 ## Files
 
@@ -82,9 +82,9 @@ python3 -c "import csv; [print(r['name'], r['submit_url']) for r in csv.DictRead
 
 - A script opened each submit page and read it. A row counts as `open` when the page answers, stays on the same site and reads like a submit page.
 - Free, price, review time and badge values come from text on the submit page. Where that page said nothing, up to four more pages on the same site were read (pricing, FAQ, advertise). The JSON gives the source URL for each value.
-- Dates of the values in the JSON: 266 rows have values read on 27 December only, 83 rows have at least one value read on 28 December (and none later), 76 rows have at least one value read or corrected on 30 December (including values that were removed), and 10 rows carry no value. `last_verified` is the date the submit page was opened, not the date of every value.
+- Dates of the values in the JSON: 266 rows have values read on 27 December only, 82 rows have at least one value read on 28 December (and none later), 77 rows have at least one value read or corrected on 30 December (including values that were removed), and 10 rows carry no value. `last_verified` is the date the submit page was opened, not the date of every value.
 - 12 values were corrected from saved page text on 29 December 2026.
-- On 30 December 2026 we re-read selected rows after a review. Values changed in 71 rows. Each change, and each replaced quote, is in `data/corrections.json`.
+- On 30 December 2026 we re-read selected rows after a review. Values changed in 72 rows. Each change, and each replaced quote, is in `data/corrections.json`.
 - Values were picked out by software and have not all been checked by a person. Terms change, so read the page before you pay.
 - Ranks come from the Tranco top 1M list, ID 49PKX (https://tranco-list.eu/list/49PKX/1000000).
 - Not in these files: submit pages that opened but where no terms were found, and pages we could not confirm. The live table lists both separately.
@@ -93,7 +93,7 @@ We are not affiliated with the sites listed.
 
 ## Known issues
 
-- The live table at https://tools.seeknoter.com/ai-launch-directories/ and the Gumroad free pack were corrected on 2026-12-30 with the same 98 corrections as `data/corrections.json`, plus three more read that day that this repository does not have yet: the `launchef.com` badge and the `ailaunch.space` review time and badge.
+- The live table at https://tools.seeknoter.com/ai-launch-directories/, the Gumroad free pack and this repository now use the same 101 corrections (2026-12-30), listed in `data/corrections.json`.
 - Most rows were not re-read on 30 December 2026, and some will have a missing or higher price than the site offers. In one batch of 87 rows from the start of the alphabet, the re-read turned up a missing or cheaper price in more than ten.
 - A separate set of 87 rows, those whose price page was missing from one of our saved copies, was checked for cheaper prices on 30 December: 86 could be read. `dir2ai.com` answered HTTP 403.
 - The search for cheaper prices looked for $, € and £ amounts. Prices in other currencies may have been missed.
