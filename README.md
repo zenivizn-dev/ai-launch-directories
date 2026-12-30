@@ -1,6 +1,6 @@
 # AI launch directories
 
-435 places where you can submit an AI tool, SaaS or startup for a listing. 312 of them say on their own site that a free listing exists, sometimes with a condition such as a badge or a link back.
+435 places where you can submit an AI tool, SaaS or startup for a listing. 313 of them say on their own site that a free listing exists, sometimes with a condition such as a badge or a link back.
 
 Submit pages were opened on 27 December 2026. Some values were read or corrected later, the latest on 30 December 2026 (see [How it was checked](#how-it-was-checked)).
 
@@ -24,9 +24,9 @@ The CSV is UTF-8 without a byte order mark. In Excel, do not double-click it. Us
 | | Rows |
 |---|---|
 | Listed | 435 |
-| Free listing: `yes` | 312 |
+| Free listing: `yes` | 313 |
 | Free listing: `no` | 20 |
-| Free listing: `not_stated` | 103 |
+| Free listing: `not_stated` | 102 |
 | Price shown | 305 |
 | Page says there are no fees | 8 |
 | Review time shown (73 of these apply to the paid option only) | 208 |
@@ -61,7 +61,7 @@ By category: AI tools 209, Launch sites 103, Software 99, Startups 24.
 - A one-time payment where the site has one. A cheaper yearly plan can exist next to it (for example $19 a year or $49 once shows as `$49`).
 - Where we only found a recurring fee, the cell says so: `$49 a year`, `$14 a month`.
 - Ad slots, sponsorships and separate tool bundles are not counted.
-- `(offer price)`: the page presents it as a sale, launch, early-bird or limited-time price. `(with a code on their page)`: you need the code. For three offers ending on 31 December 2026 we give the regular price instead.
+- `(offer price)`: the page presents it as a sale, launch, early-bird or limited-time price. `(with a code on their page)`: you need the code. For three offers that end between 31 December 2026 and 3 January 2027 we give the regular price instead.
 - `No fees`: the page says submitting costs nothing. Empty: we have no price to give.
 
 ### `review_time`
@@ -82,9 +82,9 @@ python3 -c "import csv; [print(r['name'], r['submit_url']) for r in csv.DictRead
 
 - A script opened each submit page and read it. A row counts as `open` when the page answers, stays on the same site and reads like a submit page.
 - Free, price, review time and badge values come from text on the submit page. Where that page said nothing, up to four more pages on the same site were read (pricing, FAQ, advertise). The JSON gives the source URL for each value.
-- Dates of the values in the JSON: 272 rows have values read on 27 December only, 87 rows have at least one value read on 28 December (and none later), 65 rows have at least one value read or corrected on 30 December, and 11 rows carry no value. `last_verified` is the date the submit page was opened, not the date of every value.
+- Dates of the values in the JSON: 271 rows have values read on 27 December only, 85 rows have at least one value read on 28 December (and none later), 69 rows have at least one value read or corrected on 30 December (including values that were removed), and 10 rows carry no value. `last_verified` is the date the submit page was opened, not the date of every value.
 - 12 values were corrected from saved page text on 29 December 2026.
-- On 30 December 2026 we re-read selected rows after a review and changed values in 65 of them. Each change, and each replaced quote, is in `data/corrections.json`.
+- On 30 December 2026 we re-read selected rows after a review. Values changed in 66 rows. Each change, and each replaced quote, is in `data/corrections.json`.
 - Values were picked out by software and have not all been checked by a person. Terms change, so read the page before you pay.
 - Ranks come from the Tranco top 1M list, ID 49PKX (https://tranco-list.eu/list/49PKX/1000000).
 - Not in these files: submit pages that opened but where no terms were found, and pages we could not confirm. The live table lists both separately.
@@ -96,7 +96,7 @@ We are not affiliated with the sites listed.
 - Most rows were not re-read on 30 December 2026, and some will have a missing or higher price than the site offers. In one batch of 87 rows from the start of the alphabet, the re-read turned up a missing or cheaper price in more than ten.
 - A separate set of 87 rows, those whose price page was missing from one of our saved copies, was checked for cheaper prices on 30 December: 86 could be read. `dir2ai.com` answered HTTP 403.
 - The search for cheaper prices looked for $, € and £ amounts. Prices in other currencies may have been missed.
-- `thatsmy.ai` answered HTTP 502 on 30 December. It stays `not_stated`, although the copy read on 27 December listed a $0 plan.
+- `thatsmy.ai` answered HTTP 502 on 30 December. Its values, including the $0 plan, are the ones read on 27 December.
 - `aipure.ai` has a "limited time free" line in its page data that the page did not visibly show. It stays `not_stated`.
 - `aicorner.net` also shows a $1 plan that it calls a temporary testing plan. We give $29.
 - `shipybara.com` offers seven free days, after which the listing goes offline unless you pay. It stays `not_stated`.
