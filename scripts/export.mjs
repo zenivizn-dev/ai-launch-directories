@@ -73,7 +73,7 @@ export function apply(rows, corrections) {
     const row = byId.get(c.id);
     if (!row) throw new Error(`correction for unknown id ${c.id}`);
     if (row[c.field] !== c.old) throw new Error(`${c.id}.${c.field}: expected "${c.old}", found "${row[c.field]}"`);
-    const prefix = c.field === 'review_time' ? 'review' : c.field;
+    const prefix = { review_time: 'review', badge_mentioned: 'badge' }[c.field] || c.field;
     const kept = c.new !== '';
     Object.assign(row, { [c.field]: c.new }, evidence(prefix, kept ? { quote: c.quote, url: c.source_url, read: c.read } : null));
   }
