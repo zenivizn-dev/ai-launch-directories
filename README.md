@@ -1,11 +1,13 @@
 # AI launch directories
 
-435 places where you can submit an AI tool, SaaS or startup for a listing. 289 of them say on their own site that a free listing exists.
+435 places where you can submit an AI tool, SaaS or startup for a listing. 312 of them say on their own site that a free listing exists, sometimes with a condition such as a badge or a link back.
 
-Last checked: 27 December 2026.
+Submit pages were opened on 27 December 2026. Some values were read or corrected later, the latest on 30 December 2026 (see [How it was checked](#how-it-was-checked)).
 
 - Sortable table: https://tools.seeknoter.com/ai-launch-directories/
 - Spreadsheet pack (free download, pay what you want): https://seeknoter.gumroad.com/l/ooewjg
+
+The table and the spreadsheet pack do not include the corrections of 30 December 2026 yet. Where they differ from the files here, use the files here.
 
 ## Files
 
@@ -13,18 +15,21 @@ Last checked: 27 December 2026.
 |---|---|
 | [`data/ai-launch-directories.csv`](data/ai-launch-directories.csv) | One row per directory, UTF-8, header row |
 | [`data/ai-launch-directories.json`](data/ai-launch-directories.json) | The same rows, plus the sentence each value was read from and the page it was on |
+| [`data/corrections.json`](data/corrections.json) | Changes made on 30 December 2026: old value, new value, page and sentence |
+
+The CSV is UTF-8 without a byte order mark. In Excel, do not double-click it. Use Data → From Text/CSV and pick UTF-8, or the € and £ signs may display wrongly.
 
 ## Counts
 
 | | Rows |
 |---|---|
 | Listed | 435 |
-| Free listing: `yes` | 289 |
-| Free listing: `paused` | 12 |
-| Free listing: `not_stated` | 134 |
-| Price shown | 291 |
-| Page says there are no fees | 9 |
-| Review time shown (74 of these apply to the paid option only) | 211 |
+| Free listing: `yes` | 312 |
+| Free listing: `no` | 20 |
+| Free listing: `not_stated` | 103 |
+| Price shown | 305 |
+| Page says there are no fees | 8 |
+| Review time shown (73 of these apply to the paid option only) | 208 |
 | With a Tranco rank | 57 |
 
 By category: AI tools 209, Launch sites 103, Software 99, Startups 24.
@@ -37,12 +42,33 @@ By category: AI tools 209, Launch sites 103, Software 99, Startups 24.
 | `website` | Domain |
 | `submit_url` | The submit page we opened |
 | `category` | `AI tools`, `Launch sites`, `Software` or `Startups`. Treat it as a rough grouping: many rows were sorted by rules applied to the name, address and page title |
-| `free` | `yes`, `paused` or `not_stated`. `not_stated` does not mean there is no free listing |
-| `price` | Price read on the site, `No fees`, or empty |
-| `review_time` | As stated on the site. `(paid option only)` means the free queue may be slower |
+| `free` | `yes`, `no` or `not_stated`. See below |
+| `price` | A price, `No fees`, or empty. See below |
+| `review_time` | As stated on the site, sometimes with a tag. See below |
 | `tranco_rank` | Rank in the Tranco top 1M list. Empty if the domain is not in it, or is a subdomain of a shared host |
 | `last_verified` | When the submit page was last opened (UTC) |
-| `status` | `open` for every row in these files |
+| `status` | `open` for every row in these files: the submit page answered when it was opened |
+
+### `free`
+
+- `yes`: the site says you can be listed without paying. There may be a condition (badge, link back, upvotes, a limited number of places, a long queue).
+- `no`: the site says there is no free listing now. It is paid only, free submissions are paused or closed, or the page is not taking submissions.
+- `not_stated`: we did not find a statement either way. It does not mean there is no free listing.
+
+### `price`
+
+- The lowest amount we read for a paid listing, a faster review or an upgrade to your listing. Other tiers may exist, and cheaper ones may have been missed.
+- A one-time payment where the site has one. A cheaper yearly plan can exist next to it (for example $19 a year or $49 once shows as `$49`).
+- Where we only found a recurring fee, the cell says so: `$49 a year`, `$14 a month`.
+- Ad slots, sponsorships and separate tool bundles are not counted.
+- `(offer price)`: the page presents it as a sale, launch, early-bird or limited-time price. `(with a code on their page)`: you need the code. For three offers ending on 31 December 2026 we give the regular price instead.
+- `No fees`: the page says submitting costs nothing. Empty: we have no price to give.
+
+### `review_time`
+
+- `(free listing)`: the site states this time for the free listing.
+- `(paid option only)`: the site states it for a paid plan. The free queue may be slower.
+- No tag: we do not know which plan it applies to, or the site makes no difference.
 
 The JSON adds `sign_in_asked`, `badge_mentioned`, and `_quote`, `_source_url` and `_read` fields for free, price, review and badge. `false` or an empty string means nothing was found, not that the answer is no.
 
@@ -56,7 +82,9 @@ python3 -c "import csv; [print(r['name'], r['submit_url']) for r in csv.DictRead
 
 - A script opened each submit page and read it. A row counts as `open` when the page answers, stays on the same site and reads like a submit page.
 - Free, price, review time and badge values come from text on the submit page. Where that page said nothing, up to four more pages on the same site were read (pricing, FAQ, advertise). The JSON gives the source URL for each value.
-- 12 values were later corrected from the saved page text (29 December 2026).
+- Dates of the values in the JSON: 272 rows have values read on 27 December only, 87 rows have at least one value read on 28 December (and none later), 65 rows have at least one value read or corrected on 30 December, and 11 rows carry no value. `last_verified` is the date the submit page was opened, not the date of every value.
+- 12 values were corrected from saved page text on 29 December 2026.
+- On 30 December 2026 we re-read selected rows after a review and changed values in 65 of them. Each change, and each replaced quote, is in `data/corrections.json`.
 - Values were picked out by software and have not all been checked by a person. Terms change, so read the page before you pay.
 - Ranks come from the Tranco top 1M list, ID 49PKX (https://tranco-list.eu/list/49PKX/1000000).
 - Not in these files: submit pages that opened but where no terms were found, and pages we could not confirm. The live table lists both separately.
@@ -65,19 +93,27 @@ We are not affiliated with the sites listed.
 
 ## Known issues
 
+- Most rows were not re-read on 30 December 2026, and some will have a missing or higher price than the site offers. In one batch of 87 rows from the start of the alphabet, the re-read turned up a missing or cheaper price in more than ten.
+- A separate set of 87 rows, those whose price page was missing from one of our saved copies, was checked for cheaper prices on 30 December: 86 could be read. `dir2ai.com` answered HTTP 403.
+- The search for cheaper prices looked for $, € and £ amounts. Prices in other currencies may have been missed.
+- `thatsmy.ai` answered HTTP 502 on 30 December. It stays `not_stated`, although the copy read on 27 December listed a $0 plan.
+- `aipure.ai` has a "limited time free" line in its page data that the page did not visibly show. It stays `not_stated`.
+- `aicorner.net` also shows a $1 plan that it calls a temporary testing plan. We give $29.
+- `shipybara.com` offers seven free days, after which the listing goes offline unless you pay. It stays `not_stated`.
+- `heresmyai.com` was not taking new submissions on 30 December. Its `status` still reads `open`.
 - `thepopularapps.com` is listed with an `http://` submit URL (the `https://` address also answered on 30 December 2026).
-- Link status was re-tested on a sample of 30 of the 435 rows on 30 December 2026. All 30 answered with HTTP 200 (one only to a GET request, not HEAD). The other rows were not re-tested on that date.
+- Link status was re-tested on a sample of 30 of the 435 rows on 30 December 2026. All 30 answered with HTTP 200 (one only to a GET request, not HEAD). The other links were not re-tested as a set.
 
 ## Rebuild the files
 
 Needs Node 18 or later.
 
 ```sh
-node scripts/export.mjs           # reads the data behind the live table
+node scripts/export.mjs           # reads the data behind the live table, then applies data/corrections.json
 node --test scripts/export.test.mjs
 ```
 
-If the live table has been updated since the date above, the rebuilt counts will differ from the ones in this README.
+If the live table has been updated since the dates above, the rebuilt counts can differ from the ones in this README. The script stops if a correction no longer matches the live value, or if there are no rows.
 
 ## Contributing
 
