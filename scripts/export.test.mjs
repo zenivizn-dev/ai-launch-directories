@@ -76,3 +76,8 @@ test('a corrected price or review time is in its own quote', () => {
     .map(c => `${c.id}.${c.field}`);
   assert.deepEqual(missing, []);
 });
+test('a badge correction writes the badge evidence columns', () => {
+  const [a] = apply(build(data).rows, [fix('a', 'badge_mentioned', false, true)]);
+  assert.deepEqual([a.badge_mentioned, a.badge_quote, a.badge_source_url, a.badge_read], [true, 'q', 'https://a.test/p', '2026-12-30']);
+  assert.equal('badge_mentioned_quote' in a, false);
+});
