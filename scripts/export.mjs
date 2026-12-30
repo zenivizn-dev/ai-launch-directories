@@ -72,6 +72,7 @@ export function apply(rows, corrections) {
   for (const c of corrections) {
     const row = byId.get(c.id);
     if (!row) throw new Error(`correction for unknown id ${c.id}`);
+    if (c.old !== c.new && row[c.field] === c.new) continue; // the live table has it already
     if (row[c.field] !== c.old) throw new Error(`${c.id}.${c.field}: expected "${c.old}", found "${row[c.field]}"`);
     const prefix = { review_time: 'review', badge_mentioned: 'badge' }[c.field] || c.field;
     const kept = c.new !== '';
