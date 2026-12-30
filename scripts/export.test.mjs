@@ -86,3 +86,33 @@ test('a correction the live data already has is skipped', () => {
   assert.deepEqual([a.free, a.free_quote], ['yes', 'mail [email address]']);
   assert.deepEqual([b.price, b.price_quote], ['$9.99', 'q']); // old === new still replaces the evidence
 });
+
+// Keys the data behind the live table has had since 30 December 2026.
+const corrected = { rows: [
+  { ...base, id: 'm', name: 'M', price: { value: '£1', amount: 1, per: 'month' }, freeunclear: { value: true, quote: 'seven days free', read: '2026-12-30', url: base.submit_url } },
+  { ...base, id: 'n', name: 'N', price: { value: '$4.99', amount: 4.99, offer: true } },
+  { ...base, id: 'o', name: 'O', price: { value: '$49', amount: 49, per: 'year', offer: true, code: 'X' } },
+] };
+
+test('a recurring or offer price reads as it does in the live table', () => {
+  assert.deepEqual(build(corrected).rows.map(r => r.price), ['£1 a month', '$4.99 (offer price)', '$49 a year (offer price) (with a code on their page)']);
+});
+test('the live data with a period price passes the corrections', () => {
+  const [m] = apply(build(corrected).rows, [fix('m', 'price', '£10', '£1 a month')]);
+  assert.equal(m.price, '£1 a month');
+});
+test('a free listing that is not clear keeps its sentence', () => {
+  const [m] = build(corrected).rows;
+  assert.deepEqual([m.free, m.free_quote, m.free_source_url, m.free_read], ['not_stated', 'seven days free', base.submit_url, '2026-12-30']);
+});
+test('the published files carry the three later corrections of 30 December', () => {
+  const read = f => readFileSync(new URL('../data/' + f, import.meta.url), 'utf8');
+  const rows = new Map(JSON.parse(read('ai-launch-directories.json')).rows.map(r => [r.id, r]));
+  const launchef = rows.get('launchef'), space = rows.get('ai-launch-space');
+  assert.deepEqual([launchef.badge_mentioned, launchef.badge_source_url, launchef.badge_read], [true, 'https://launchef.com/submit', '2026-12-30']);
+  assert.equal(space.review_time, 'up to a month (free listing)');
+  assert.match(space.badge_quote, /takes up to a month/);
+  assert.match(read('ai-launch-directories.csv'), /AI Launch Space,.*,up to a month \(free listing\),/);
+  assert.equal(rows.get('startup-list').price, '£1 a month');
+  assert.ok(JSON.parse(read('corrections.json')).length >= 101);
+});
