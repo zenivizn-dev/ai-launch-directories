@@ -848,5 +848,85 @@
   "quote": "Listing Plan * Free$0Basic listing with SEO backlink",
   "read": "2026-12-27",
   "note": "The quote read on 27 December lists a $0 plan; the page answered HTTP 502 on 30 December"
+ },
+ {
+  "id": "open-launch",
+  "field": "free",
+  "old": "yes",
+  "new": "no",
+  "source_url": "https://open-launch.com/pricing",
+  "quote": "Free launches are fully booked into 2027.",
+  "read": "2026-12-30",
+  "note": "No free launch can be booked now; the page says Premium is the only way to launch right now"
+ },
+ {
+  "id": "openhunts",
+  "field": "price",
+  "old": "$14.90",
+  "new": "$14.90",
+  "source_url": "https://openhunts.com/pricing",
+  "quote": "Premium Launch $14.9 /launch $9.69 with code OHMAS35",
+  "read": "2026-12-30",
+  "note": "Kept: regular price. $9.69 needs the Christmas sale code; no end date seen on the page"
+ },
+ {
+  "id": "twelve-tools",
+  "field": "price",
+  "old": "$36",
+  "new": "$36",
+  "source_url": "https://twelve.tools/submit",
+  "quote": "Pro $ 36 one-time payment — no subscription $36 $25.20 FROGDR",
+  "read": "2026-12-30",
+  "note": "Kept: regular price. $25.20 needs the FROGDR code"
+ },
+ {
+  "id": "launchpadly",
+  "field": "badge_mentioned",
+  "old": false,
+  "new": true,
+  "source_url": "https://launchpadly.co/login?redirect=%2Fsubmit",
+  "quote": "Free listings review in 1–3 days with a site badge",
+  "read": "2026-12-30",
+  "note": "Free listing comes with a site badge"
+ },
+ {
+  "id": "pickapps",
+  "field": "badge_mentioned",
+  "old": false,
+  "new": true,
+  "source_url": "https://pickapps.org/submit",
+  "quote": "We verify the PickApps badge before approving free listings.",
+  "read": "2026-12-30",
+  "note": "Free listing needs the badge"
+ },
+ {
+  "id": "indiehustles",
+  "field": "badge_mentioned",
+  "old": false,
+  "new": true,
+  "source_url": "https://indiehustles.com/login?next=%2Fsubmit",
+  "quote": "Joins the queue once our badge is on your site.",
+  "read": "2026-12-30",
+  "note": "Free listing needs the badge"
+ },
+ {
+  "id": "startup-list",
+  "field": "badge_mentioned",
+  "old": false,
+  "new": true,
+  "source_url": "https://startup-list.org/submit",
+  "quote": "You can also add our small \"Listed on Startup List\" badge to your website and validate it to publish sooner.",
+  "read": "2026-12-30",
+  "note": "Optional badge to publish sooner"
+ },
+ {
+  "id": "ai-agent-hub",
+  "field": "badge_mentioned",
+  "old": false,
+  "new": true,
+  "source_url": "https://aiagentehub.com/pricing",
+  "quote": "Free listing requires a reciprocal dofollow backlink.",
+  "read": "2026-12-30",
+  "note": "Link-back condition, counted the same way as other rows"
  }
 ]
