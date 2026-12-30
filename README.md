@@ -93,6 +93,7 @@ We are not affiliated with the sites listed.
 
 ## Known issues
 
+- The live table at https://tools.seeknoter.com/ai-launch-directories/ and the Gumroad free pack were corrected on 2026-12-30 with the same 98 corrections as `data/corrections.json`, plus three more read that day that this repository does not have yet: the `launchef.com` badge and the `ailaunch.space` review time and badge.
 - Most rows were not re-read on 30 December 2026, and some will have a missing or higher price than the site offers. In one batch of 87 rows from the start of the alphabet, the re-read turned up a missing or cheaper price in more than ten.
 - A separate set of 87 rows, those whose price page was missing from one of our saved copies, was checked for cheaper prices on 30 December: 86 could be read. `dir2ai.com` answered HTTP 403.
 - The search for cheaper prices looked for $, € and £ amounts. Prices in other currencies may have been missed.
